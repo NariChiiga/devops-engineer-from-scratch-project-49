@@ -48,3 +48,6 @@ cd devops-engineer-from-scratch-project-49
 
 ## Игра "Прогрессия"
 [![asciicast](https://asciinema.org/a/zKnTZ1Aad96lx9Ww.svg)](https://asciinema.org/a/zKnTZ1Aad96lx9Ww)
+
+## Игра "Простые числа"
+[![asciicast](https://asciinema.org/a/fa9o2ETI7hVQomQs.svg)](https://asciinema.org/a/fa9o2ETI7hVQomQs)
