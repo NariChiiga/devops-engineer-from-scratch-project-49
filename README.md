@@ -45,3 +45,6 @@ cd devops-engineer-from-scratch-project-49
 
 ## Игра "НОД"
 [![asciicast](https://asciinema.org/a/scUzj4Z6OvpZ7MKm.svg)](https://asciinema.org/a/scUzj4Z6OvpZ7MKm)
+
+## Игра "Прогрессия"
+[![asciicast](https://asciinema.org/a/zKnTZ1Aad96lx9Ww.svg)](https://asciinema.org/a/zKnTZ1Aad96lx9Ww)
