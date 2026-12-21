@@ -39,3 +39,6 @@ cd devops-engineer-from-scratch-project-49
 
 ## Игра "Проверка на чётность" (brain-even)
 [![asciicast](https://asciinema.org/a/afzXqsQ1zfFDEbHo.svg)](https://asciinema.org/a/afzXqsQ1zfFDEbHo)
+
+## Игра "Калькулятор"
+[![asciicast](https://asciinema.org/a/vyZB2V4WwUjDpZSA.svg)](https://asciinema.org/a/vyZB2V4WwUjDpZSA)
