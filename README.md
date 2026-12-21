@@ -42,3 +42,6 @@ cd devops-engineer-from-scratch-project-49
 
 ## Игра "Калькулятор"
 [![asciicast](https://asciinema.org/a/vyZB2V4WwUjDpZSA.svg)](https://asciinema.org/a/vyZB2V4WwUjDpZSA)
+
+## Игра "НОД"
+[![asciicast](https://asciinema.org/a/scUzj4Z6OvpZ7MKm.svg)](https://asciinema.org/a/scUzj4Z6OvpZ7MKm)
