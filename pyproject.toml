@@ -1,7 +1,7 @@
 [project]
 name = "brain-games"
 version = "0.1.0"
-description = "Add your description here"
+description = "Набор из пяти математических мини-игр в консоли (Игры разума)"
 readme = "README.md"
 authors = [
     { name = "Nari Chiiga", email = "buza1058@gmail.com" }
